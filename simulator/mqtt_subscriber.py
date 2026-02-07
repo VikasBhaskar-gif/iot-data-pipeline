@@ -8,7 +8,6 @@ def on_message(client, userdata, msg):
     print("Received:", msg.payload.decode())
 
 client = client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
-
 client.on_message = on_message
 
 client.connect(BROKER, PORT, 60)

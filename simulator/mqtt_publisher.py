@@ -8,7 +8,7 @@ BROKER = "broker.hivemq.com"
 PORT = 1883
 TOPIC = "vit/iot/sim-001"
 
-client = client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
+client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
 client.connect(BROKER, PORT, 60)
 
 DEVICE_ID = "sim-001"
